@@ -5,7 +5,6 @@ import { Toaster } from 'react-hot-toast'
 
 // Layout
 import Navbar from './components/layout/Navbar'
-import Footer from './components/layout/Footer'
 import LoadingScreen from './components/layout/LoadingScreen'
 import ScrollProgress from './components/animations/ScrollProgress'
 import CustomCursor from './components/animations/CustomCursor'
@@ -76,7 +75,7 @@ function AnimatedRoutes() {
             </div>
           } />
         </Routes>
-        {!hideFooter && <Footer />}
+        {/* {!hideFooter && <Footer />}*/}
       </motion.div>
     </AnimatePresence>
   )

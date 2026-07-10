@@ -1,5 +1,6 @@
+
 import { Link } from 'react-router-dom'
-import { Instagram, Facebook, Linkedin, MapPin, Phone, Mail, Clock } from 'lucide-react'
+// import { Instagram, Facebook, Linkedin, MapPin, Phone, Mail, Clock } from 'lucide-react'
 import { useState } from 'react'
 
 const quickLinks = [
@@ -13,11 +14,11 @@ const quickLinks = [
   { label: 'Contact', path: '/contact' },
 ]
 
-const socialLinks = [
-  { icon: Instagram, label: 'Instagram', href: '#' },
-  { icon: Facebook, label: 'Facebook', href: '#' },
-  { icon: Linkedin, label: 'LinkedIn', href: '#' },
-]
+// const socialLinks = [
+//   { icon: Instagram, label: 'Instagram', href: '#' },
+//   { icon: Facebook, label: 'Facebook', href: '#' },
+//   { icon: Linkedin, label: 'LinkedIn', href: '#' },
+// ]
 
 export default function Footer() {
   const [email, setEmail] = useState('')
@@ -68,7 +69,7 @@ export default function Footer() {
               Where culinary artistry meets timeless elegance. Every dish tells a story, every moment becomes a memory.
             </p>
             <div style={{ display: 'flex', gap: 12 }}>
-              {socialLinks.map(({ icon: Icon, label, href }) => (
+              {/* {socialLinks.map(({ icon: Icon, label, href }) => (
                 <a
                   key={label}
                   href={href}
@@ -98,7 +99,7 @@ export default function Footer() {
                 >
                   <Icon size={16} />
                 </a>
-              ))}
+              ))} */}
               {/* Pinterest */}
               <a
                 href="#"
